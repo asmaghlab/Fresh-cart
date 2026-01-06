@@ -1,0 +1,15 @@
+import { createContext } from "react";
+
+export const OrderContext = createContext('');
+
+export default function OrderContextProvider({ children }) {
+
+    async function onlineOrder(cartId,shippingAddress) {
+        return data
+    }
+  return (
+    <OrderContext.Provider value={{}}>
+      {children}
+    </OrderContext.Provider>
+  );
+}
